@@ -23,4 +23,4 @@ Drop this folder into your Claude skills, say "review my lab meeting update", pa
 ## 注意 / Note
 
 风格是照我自己导师写的，你的导师不一样就自己改 SKILL.md。
-My own advisor is horrible.
+My advisor is horrible.
